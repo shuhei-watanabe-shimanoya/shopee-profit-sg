@@ -1,0 +1,135 @@
+{
+  "timeZone": "America/New_York",
+  "dependencies": {
+    "libraries": [
+      {
+        "userSymbol": "shopee",
+        "version": "0",
+        "libraryId": "1d4ZhvNpChYitSa9BsN9LaeUd17RI6xtwSxlnVOkqGyErEJUhDBg4c9dI",
+        "developmentMode": true
+      }
+    ]
+  },
+  "exceptionLogging": "STACKDRIVER",
+  "runtimeVersion": "V8",
+  "sheets": {
+    "macros": [
+      {
+        "menuName": "1",
+        "functionName": "_1"
+      },
+      {
+        "menuName": "tyouhuku",
+        "functionName": "tyouhuku"
+      },
+      {
+        "menuName": "3",
+        "functionName": "_3"
+      },
+      {
+        "menuName": "4",
+        "functionName": "_4"
+      },
+      {
+        "menuName": "11",
+        "functionName": "_11"
+      },
+      {
+        "menuName": "soryo",
+        "functionName": "soryo"
+      },
+      {
+        "menuName": "21",
+        "functionName": "_21"
+      },
+      {
+        "menuName": "31",
+        "functionName": "_31"
+      },
+      {
+        "menuName": "88",
+        "functionName": "_88"
+      },
+      {
+        "menuName": "group",
+        "functionName": "group"
+      },
+      {
+        "menuName": "left",
+        "functionName": "left"
+      },
+      {
+        "menuName": "zz",
+        "functionName": "zz"
+      },
+      {
+        "menuName": "last",
+        "functionName": "last"
+      },
+      {
+        "menuName": "last3",
+        "functionName": "last3"
+      },
+      {
+        "menuName": "lastlast",
+        "functionName": "lastlast"
+      },
+      {
+        "menuName": "last6",
+        "functionName": "last6"
+      },
+      {
+        "menuName": "fil",
+        "functionName": "fil"
+      },
+      {
+        "menuName": "delete",
+        "functionName": "delete1"
+      },
+      {
+        "menuName": "123",
+        "functionName": "_123"
+      },
+      {
+        "menuName": "333",
+        "functionName": "_333"
+      },
+      {
+        "menuName": "fff",
+        "functionName": "fff"
+      },
+      {
+        "menuName": "kkk",
+        "functionName": "kkk"
+      },
+      {
+        "menuName": "orders",
+        "functionName": "orders"
+      },
+      {
+        "menuName": "fil",
+        "functionName": "fil"
+      },
+      {
+        "menuName": "jidou",
+        "functionName": "jidou"
+      },
+      {
+        "menuName": "lkas",
+        "functionName": "lkas"
+      },
+      {
+        "menuName": "aaa",
+        "functionName": "aaa"
+      },
+      {
+        "menuName": "無題のマクロ",
+        "functionName": "myFunction"
+      },
+      {
+        "menuName": "無題のマクロ",
+        "functionName": "myFunction"
+      }
+    ]
+  }
+}
